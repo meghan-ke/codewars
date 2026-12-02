@@ -4,3 +4,18 @@ function findStrangeValue() {
   x === x;
   return x;
 }
+
+//Sum without highest and lowest number(Kata 2)
+function sumArray(array) {
+  if ( array === null || array.length < 3){
+    return 0;
+  }
+  else {
+    var list = array.toSorted((a, b) =>  a - b );
+    var sum = 0;
+    for ( var i = 1; i < list.length - 1; i++){
+     sum += list[i];
+    }
+  }
+ return sum;
+}
