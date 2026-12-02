@@ -7,7 +7,7 @@ function findStrangeValue() {
 
 //Sum without highest and lowest number(Kata 2)
 function sumArray(array) {
-  if ( array === null || array.length < 3){
+  if ( array === null || array === undefined || array.length < 3){
     return 0;
   }
   else {
