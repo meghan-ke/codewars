@@ -19,3 +19,17 @@ function sumArray(array) {
   }
  return sum;
 }
+
+// Flick Switch
+function flickSwitch(arr){
+  var newArray = [];
+  var state = true;
+  for ( i = 0; i < arr.length; i++){
+    if (arr[i] === "flick"){
+      state = !state;
+  }
+    newArray.push(state);
+ }
+  return newArray;
+  
+}
