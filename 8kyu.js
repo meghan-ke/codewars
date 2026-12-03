@@ -34,6 +34,12 @@ function flickSwitch(arr){
   
 }
 
+//Is the string uppercase?
+String.prototype.isUpperCase = function() {
+  // your code here
+  return String(this) === this.toUpperCase() 
+}
+
 // Convert a Boolean to a String
 function booleanToString(b){
   //your code here
