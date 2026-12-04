@@ -45,3 +45,22 @@ function booleanToString(b){
   //your code here
   return b.toString();
 }
+
+// Sum The Strings
+function sumStr(a,b) {
+  var nonNumber = "";
+  if (a && b){
+    var sum = Number(a) + Number(b);
+    return String(sum);
+  }
+  else if ( a === nonNumber && b){
+    return b;
+  }
+  else if ( a && b === nonNumber){
+    return a;
+  }
+  else {
+    return 0;
+  }
+
+}
