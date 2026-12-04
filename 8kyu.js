@@ -73,3 +73,13 @@ function howManyDalmatians(number) {
   
   return respond;
 } 
+
+// Do I get a bonus?
+function bonusTime(salary, bonus) {
+  if (bonus){
+    salary = salary * 10;
+    return "£" + String(salary);
+  } else{
+    return "£" + String(salary);
+  }
+}
