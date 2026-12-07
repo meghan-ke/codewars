@@ -83,3 +83,16 @@ function bonusTime(salary, bonus) {
     return "£" + String(salary);
   }
 }
+
+//Price of Mangoes
+function mango(quantity, price){
+  var free = 0;
+  for ( i = 1; i <= quantity; i++){
+    if ( i % 3 === 0){
+       free += 1;
+    }
+  }
+  var paid = quantity - free;
+  var total = paid * price;
+  return total;
+}
