@@ -117,3 +117,25 @@ function divisibleBy(numbers, divisor){
   });
   return results;
 }
+
+//Beginner Series #1 School Paperwork
+function paperwork(n, m) {
+  let total ;
+  if ( n <= 0 || m <= 0){
+    return 0;
+  } else {
+    total = n * m;
+  }
+  return total;
+}
+
+//A Needle in the Haystack
+function findNeedle(haystack) {
+  var result;
+  haystack.forEach(function(item, index){
+    if ( item === "needle"){
+       result = `found the needle at position ${index}`;
+    }
+  });
+  return result;
+}
