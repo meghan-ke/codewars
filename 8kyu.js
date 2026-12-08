@@ -139,3 +139,14 @@ function findNeedle(haystack) {
   });
   return result;
 }
+
+//Reversed Words
+function reverseWords(str){
+  let newStr = str.split(" ");
+  let str2 = [];
+  for ( i = newStr.length -1; i >= 0; i--){
+    str2.push(newStr[i]);
+  }
+  
+  return str2.join(" ");
+}
