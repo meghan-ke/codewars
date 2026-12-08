@@ -106,3 +106,14 @@ function _if(bool, func1, func2) {
     func2();
   } 
 }
+
+//Find numbers which are divisible by given number
+function divisibleBy(numbers, divisor){
+  var results = [];
+  numbers.forEach(function(num){
+    if ( num % divisor === 0){
+      results.push(num);
+    }
+  });
+  return results;
+}
