@@ -165,3 +165,15 @@ function playerRankUp (points) {
     return false;
   }
 }
+//Will there be enough space?
+function enough(cap, on, wait) {
+  var left ;
+  left = cap - on ;
+  if ( left === 0){
+    return wait;
+  } else if ( left >= wait){
+    return 0;
+  } else {
+    return Math.abs(left - wait);
+  }
+}
