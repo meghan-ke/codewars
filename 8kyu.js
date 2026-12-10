@@ -150,3 +150,9 @@ function reverseWords(str){
   
   return str2.join(" ");
 }
+
+//Exclusive "or" (xor) Logical Operator
+function xor(a, b) {
+  return ( a === true && b === false) ? true : 
+  ( a === false && b === true) ? true : false;
+}
