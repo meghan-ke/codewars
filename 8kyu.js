@@ -109,13 +109,13 @@ function _if(bool, func1, func2) {
 
 //Find numbers which are divisible by given number
 function divisibleBy(numbers, divisor){
-  var results = [];
+var newArray = [];
   numbers.forEach(function(num){
-    if ( num % divisor === 0){
-      results.push(num);
+    if(num % divisor === 0){
+      return newArray.push(num);
     }
-  });
-  return results;
+  }) ?? 0;
+  return newArray;
 }
 
 //Beginner Series #1 School Paperwork
