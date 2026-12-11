@@ -189,3 +189,11 @@ function swapValues(arguments) {
     arguments[1] = temp;
   return arguments;
 }
+//Well of Ideas - Easy Version
+function well(x){
+  let Good = x.filter(function(word) {
+    return word === 'good';
+  });
+  return (Good.length === 0) ? 'Fail!' : 
+  (Good.length <= 2) ? 'Publish!' : 'I smell a series!';
+}
