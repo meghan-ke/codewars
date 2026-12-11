@@ -156,6 +156,10 @@ function xor(a, b) {
   return ( a === true && b === false) ? true : 
   ( a === false && b === true) ? true : false;
 }
+//MakeUpperCase
+function makeUpperCase(str) {
+  return str.toUpperCase();
+}
 
 //Online RPG: player to qualifying stage?
 function playerRankUp (points) {
@@ -176,4 +180,12 @@ function enough(cap, on, wait) {
   } else {
     return Math.abs(left - wait);
   }
+}
+//Swap Values
+function swapValues(arguments) {
+//     const args = [...arguments];
+    const temp = arguments[0];
+    arguments[0] = arguments[1];
+    arguments[1] = temp;
+  return arguments;
 }
