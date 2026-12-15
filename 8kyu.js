@@ -261,3 +261,16 @@ function whatday(num) {
   }
 
 }
+//Evil or Odious
+function evil(n) {
+    var binary = n.toString(2);
+  
+    var ones = Array.from(binary).reduce((acc, currentItem) => {
+      return acc + Number(currentItem);
+      }, 0);
+  if ( ones % 2 === 0){
+    return "It's Evil!";
+  } else {
+    return "It's Odious!";
+  }
+}
