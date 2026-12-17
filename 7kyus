@@ -1,0 +1,13 @@
+Tidy Number 
+function tidyNumber(n){
+    if ( n === undefined || n === null){
+      return true;
+    }
+    var num = Array.from(n.toString());
+    for ( var i = 0; i < num.length; i++){
+     if ( Number(num[i]) > Number(num[i+1])){
+      return false;
+     } 
+    }
+    return true;
+}
