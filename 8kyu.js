@@ -274,26 +274,3 @@ function evil(n) {
     return "It's Odious!";
   }
 }
-//Rock Off!
-function solve(a, b) {
-
-var aliceBand = 0;
-var bobBand = 0;
-  a.forEach(function(alice, index, array){
-    if (array[index] > b[index]){
-      aliceBand += 1;
-    } else if (array[index] < b[index]){
-      bobBand += 1;
-    } 
-  });
-  
-  
-  if (aliceBand > bobBand){
-    return `${aliceBand}, ${bobBand}: Alice made "Kurt" proud!`;
-  } else if ( aliceBand < bobBand){
-    return `${aliceBand}, ${bobBand}: Bob made "Jeff" proud!`;
-  } else {
-    return `${aliceBand}, ${bobBand}: that looks like a "draw"! Rock on!`;
-  }
-
-}
