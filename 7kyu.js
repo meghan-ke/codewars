@@ -1,1 +1,36 @@
+//Tidy Number 
+function tidyNumber(n){
+    if ( n === undefined || n === null){
+      return true;
+    }
+    var num = Array.from(n.toString());
+    for ( var i = 0; i < num.length; i++){
+     if ( Number(num[i]) > Number(num[i+1])){
+      return false;
+     } 
+    }
+    return true;
+}
+//Rock Off!
+function solve(a, b) {
 
+var aliceBand = 0;
+var bobBand = 0;
+  a.forEach(function(alice, index, array){
+    if (array[index] > b[index]){
+      aliceBand += 1;
+    } else if (array[index] < b[index]){
+      bobBand += 1;
+    } 
+  });
+  
+  
+  if (aliceBand > bobBand){
+    return `${aliceBand}, ${bobBand}: Alice made "Kurt" proud!`;
+  } else if ( aliceBand < bobBand){
+    return `${aliceBand}, ${bobBand}: Bob made "Jeff" proud!`;
+  } else {
+    return `${aliceBand}, ${bobBand}: that looks like a "draw"! Rock on!`;
+  }
+
+}
