@@ -34,3 +34,17 @@ var bobBand = 0;
   }
 
 }
+//Simple Sequence Validator
+function validateSequence(x) { 
+  var difference = x[1] - x[0];
+  var valid = true;
+  x.forEach(function(item, index, array){
+    if ( index < array.length -1){
+      if ( array[index +1] - item !== difference){
+        valid = false;
+     }
+    }
+  
+  });
+  return valid;
+}
