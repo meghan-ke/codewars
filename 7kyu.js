@@ -48,3 +48,24 @@ function validateSequence(x) {
   });
   return valid;
 }
+//Redacted!
+function redacted(doc1, doc2) {
+  var result = true;
+
+    if (doc1.length !== doc2.length) {
+        return false;
+    }
+
+    for (var i = 0; i < doc2.length; i++) {
+        if (doc1[i] === 'X') {
+            continue;
+        }
+
+        if (doc1[i] !== doc2[i]) {
+            result = false;
+            break;
+        }
+    }
+
+    return result;
+}
